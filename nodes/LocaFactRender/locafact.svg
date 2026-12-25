@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="LocaFact Render">
+  <rect x="6" y="10" width="52" height="44" rx="8" stroke="currentColor" stroke-width="4"/>
+  <path d="M16 42l11-13 9 10 6-7 10 10" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="44" cy="23" r="4" fill="currentColor"/>
+</svg>
