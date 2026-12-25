@@ -1,0 +1,11 @@
+node_modules/
+credentials/
+nodes/
+scripts/
+tests/
+.github/
+tsconfig.json
+.gitignore
+*.log
+.env
+.env.*
