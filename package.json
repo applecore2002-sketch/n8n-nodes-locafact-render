@@ -1,0 +1,67 @@
+{
+  "name": "n8n-nodes-locafact-render",
+  "version": "0.1.0",
+  "description": "Render deterministic PNG cards in n8n via LocaFact Render",
+  "license": "MIT",
+  "author": {
+    "name": "LocaFact"
+  },
+  "homepage": "https://locafact.com/workflows",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/applecore2002-sketch/n8n-nodes-locafact-render.git"
+  },
+  "bugs": {
+    "url": "https://github.com/applecore2002-sketch/n8n-nodes-locafact-render/issues"
+  },
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n-nodes",
+    "n8n",
+    "n8n-node",
+    "render",
+    "image-generation",
+    "png",
+    "svg",
+    "template",
+    "automation",
+    "workflow",
+    "locafact",
+    "opengraph",
+    "social-image",
+    "no-code"
+  ],
+  "main": "index.js",
+  "files": [
+    "dist",
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && node scripts/copy-icons.mjs",
+    "build:icons": "node scripts/copy-icons.mjs",
+    "test": "node --test tests/node-spec.test.mjs",
+    "prepublishOnly": "npm run test && npm run build"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/LocaFactRenderApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/LocaFactRender/LocaFactRender.node.js"
+    ]
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "n8n-workflow": "*",
+    "typescript": "^5.4.0"
+  }
+}
