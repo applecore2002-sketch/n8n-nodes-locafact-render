@@ -1,0 +1,19 @@
+{
+  "node": "n8n-nodes-locafact-render.locaFactRender",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": ["Marketing & Content"],
+  "resources": {
+    "credentialDocumentation": [
+      {
+        "url": "https://locafact.com/docs"
+      }
+    ],
+    "primaryDocumentation": [
+      {
+        "url": "https://locafact.com/docs"
+      }
+    ]
+  },
+  "alias": ["OpenGraph", "PNG", "Card", "Image", "LocaFact"]
+}
